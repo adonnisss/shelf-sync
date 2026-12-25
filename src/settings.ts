@@ -1,4 +1,4 @@
-import { Modal, Notice, PluginSettingTab, Setting, debounce, moment, type App, type SettingDefinitionItem, type SettingGroupItem } from "obsidian";
+import { Modal, Notice, PluginSettingTab, Setting, debounce, type App, type SettingDefinitionItem, type SettingGroupItem } from "obsidian";
 import { goodreadsUser } from "./goodreads.ts";
 import { letterboxdUser } from "./letterboxd.ts";
 import { readExtra } from "./library.ts";
@@ -51,7 +51,7 @@ export class ShelfSyncSettingTab extends PluginSettingTab {
 			},
 			{
 				name: "Sync now",
-				desc: plugin.lastSync ? `Last synced ${moment(plugin.lastSync).fromNow()}.` : "Not synced yet.",
+				desc: plugin.lastSync ? `Last synced ${new Date(plugin.lastSync).toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" })}.` : "Not synced yet.",
 				render: (setting) => {
 					setting.addButton((button) => button.setButtonText("Sync").setCta().onClick(async () => {
 						button.setDisabled(true);

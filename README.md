@@ -57,6 +57,8 @@ The plugin contacts two sites, and only when you filled in a profile for them:
 
 Covers are links to the image servers of Letterboxd and Goodreads (Amazon), so Obsidian loads them from there when it shows a cover.
 
+The plugin looks through the notes in your vault for one reason: to find the film and book notes you already have, wherever you moved them. It reads their properties on your device.
+
 There is no tracking, no server in between, and no other connection. Apart from those two profile names, nothing leaves your device. What the sites send is read as text and never run as code.
 
 ## Good to know

@@ -1,7 +1,7 @@
 {
 	"id": "shelf-sync",
 	"name": "Shelf Sync",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"minAppVersion": "1.13.0",
 	"description": "Sync films from Letterboxd and books from Goodreads into notes, with covers, ratings and reading status.",
 	"author": "adonnisss",
